@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "508831750846",
+    "project_id": "digiprin-76b77",
+    "storage_bucket": "digiprin-76b77.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508831750846:android:3e3d1fd0f628af6f7adcef",
+        "android_client_info": {
+          "package_name": "com.tugasakhir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD66xtuSeEVM0KLdyQKGOdLzkTegaVtDq4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
